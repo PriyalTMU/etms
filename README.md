@@ -7,7 +7,7 @@ We built it for CPS714 (Section 05, Team 03):
 - **Priyal Arora** – Scrum Master and developer
 - **Ravi Kumar** – developer
 
-**All the code is on GitHub:** https://github.com/PriyalTMU/etms
+**GitHub repository:** https://github.com/PriyalTMU/etms
 
 ## Why we built it
 
