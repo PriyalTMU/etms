@@ -7,6 +7,8 @@ We built it for CPS714 (Section 05, Team 03):
 - **Priyal Arora** – Scrum Master and developer
 - **Ravi Kumar** – developer
 
+**All the code is on GitHub:** https://github.com/PriyalTMU/etms
+
 ## Why we built it
 
 Right now, campus events are scattered across Instagram posts, posters, Google Forms and e-transfers. Students miss events, and clubs have no easy way to cap numbers or see who actually showed up. ETMS puts all of that in one place.
@@ -92,5 +94,3 @@ We worked in four Scrum sprints and finished all 54 user stories in our backlog:
 2. **Sprint 2:** registering, ticket limits, QR tickets, and My Tickets
 3. **Sprint 3:** volunteer check-in and attendance tracking
 4. **Sprint 4:** editing and cancelling events, cancelling tickets, search and filters, and paid-event checkout
-
-Want the full story, sprint by sprint? See [`docs/SPRINT-HISTORY.md`](docs/SPRINT-HISTORY.md).
