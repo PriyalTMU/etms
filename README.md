@@ -2,7 +2,7 @@
 
 ETMS is a web app for campus events. Clubs post their events, students grab tickets, and volunteers scan those tickets at the door.
 
-We built it for CPS714 (Section 05, Team 03):
+We built it for CPS714 (Section 05, Team 30):
 - **Aneesa Masood** – Product Owner and developer
 - **Priyal Arora** – Scrum Master and developer
 - **Ravi Kumar** – developer

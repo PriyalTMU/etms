@@ -1,7 +1,7 @@
 {
   "name": "etms",
   "version": "0.1.0",
-  "description": "Event Ticket Management System (ETMS) for on-campus student events - CPS714 Sec05 Team03",
+  "description": "Event Ticket Management System (ETMS) for on-campus student events - CPS714 Sec05 Team30",
   "main": "src/server.js",
   "private": true,
   "engines": {
